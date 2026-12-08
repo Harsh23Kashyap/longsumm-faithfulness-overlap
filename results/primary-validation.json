@@ -1,0 +1,150 @@
+{
+ "validator": "validate/validate_primary.py",
+ "inputs": {
+  "results/primary/primary.json": "6ea544a1dee6e5c5bfda8bf57386c6cc058e4fe18fc1fd42002fcd37642cad81",
+  "private/repo/datasets/original_annot/FAREBIO_claim_data.jsonl": "6e4e2e34593337fa3efc4becfa21ad456bf120293d271c02889faf8a7d854e7e",
+  "private/repo/datasets/original_annot/verigray.jsonl": "a9a4582e1eb96c83bd99c60ba909ee7cea3806b5c67ea735ab2dcc92d68afd39",
+  "private/repo/datasets/revised_annot/revised_verigray.jsonl": "964e100bd5fdd3fb8951e225aa068645cd3d7c2d58fa5238c335c244e76364d7",
+  "private/repo/revised_label/farebio_annotated_result.jsonl": "6d340973c3bb7f56b1e26075af8cfe6897467d667de1c37149124ed20b23143d"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "sha256 datasets/original_annot/FAREBIO_claim_data.jsonl",
+   "ok": true,
+   "detail": "6e4e2e34593337fa3efc4becfa21ad456bf120293d271c02889faf8a7d854e7e"
+  },
+  {
+   "name": "sha256 datasets/original_annot/verigray.jsonl",
+   "ok": true,
+   "detail": "a9a4582e1eb96c83bd99c60ba909ee7cea3806b5c67ea735ab2dcc92d68afd39"
+  },
+  {
+   "name": "sha256 datasets/revised_annot/revised_verigray.jsonl",
+   "ok": true,
+   "detail": "964e100bd5fdd3fb8951e225aa068645cd3d7c2d58fa5238c335c244e76364d7"
+  },
+  {
+   "name": "sha256 revised_label/farebio_annotated_result.jsonl",
+   "ok": true,
+   "detail": "6d340973c3bb7f56b1e26075af8cfe6897467d667de1c37149124ed20b23143d"
+  },
+  {
+   "name": "VeriGray sentence total 2,044",
+   "ok": true,
+   "detail": "2044"
+  },
+  {
+   "name": "FaRE-Bio valid sentences 1,458",
+   "ok": true,
+   "detail": "1458"
+  },
+  {
+   "name": "FaRE-Bio revised_label rows 77",
+   "ok": true,
+   "detail": "77"
+  },
+  {
+   "name": "VeriGray cohort 1,754",
+   "ok": true,
+   "detail": "1754"
+  },
+  {
+   "name": "FaRE-Bio cohort 1,304",
+   "ok": true,
+   "detail": "1304"
+  },
+  {
+   "name": "total events 84 (34 VeriGray, 50 FaRE-Bio)",
+   "ok": true,
+   "detail": "84"
+  },
+  {
+   "name": "verigray halves disjoint and cover the cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "verigray low half max overlap <= high half min overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "verigray control arms partition the cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "farebio halves disjoint and cover the cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "farebio low half max overlap <= high half min overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "farebio control arms partition the cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mechanism events equal FaRE-Bio primary events",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "sensitivity: compound VeriGray label read as one string (not the sealed reading)",
+   "ok": true,
+   "detail": "VeriGray strata [20, 877, 15, 878], RR 1.8342 (95% interval 1.1827 to 2.8447), verdict supported"
+  },
+  {
+   "name": "recomputed output equals primary.json (counts exact, ratios 1e-9)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder strata (dataset order swapped)",
+   "rejected": true
+  },
+  {
+   "name": "reorder arms (low and high swapped in VeriGray)",
+   "rejected": true
+  },
+  {
+   "name": "score change (rr + 1e-6)",
+   "rejected": true
+  },
+  {
+   "name": "score change (control lo95 x 1.01)",
+   "rejected": true
+  },
+  {
+   "name": "verdict change",
+   "rejected": true
+  },
+  {
+   "name": "label flip (one FaRE-Bio unrevised sentence marked revised)",
+   "rejected": true
+  },
+  {
+   "name": "membership change (one VeriGray event moved from low to high half)",
+   "rejected": true
+  },
+  {
+   "name": "membership change (one FaRE-Bio event dropped from the cohort)",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 1.896551724137931,
+  "lo95": 1.2168964515808132,
+  "hi95": 2.9558048572316764,
+  "verdict": "supported",
+  "control_rr": 1.2030108562225943,
+  "events": 84
+ }
+}

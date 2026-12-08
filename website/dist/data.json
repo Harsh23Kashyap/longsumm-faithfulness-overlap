@@ -1,0 +1,4316 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Among sentences first labeled faithful, the lower word overlap half was revised to unfaithful in 55 of 1,529 cases (3.6%), against 29 of 1,529 (1.9%) in the higher overlap half.",
+   "display_values": [
+    "55",
+    "1,529",
+    "3.6%",
+    "29",
+    "1.9%"
+   ],
+   "label": "actual local execution"
+  },
+  {
+   "id": "C2",
+   "text": "The Mantel-Haenszel rate ratio, stratified by dataset, was 1.90 (95% interval 1.22 to 2.96), which meets the sealed target of a lower bound above 1.0.",
+   "display_values": [
+    "1.90",
+    "95%",
+    "1.22",
+    "2.96",
+    "1.0"
+   ],
+   "label": "actual local execution"
+  },
+  {
+   "id": "C3",
+   "text": "The result rests on 84 revisions among 3,058 faithful sentences from VeriGray (20 of 877 against 14 of 877) and FaRE-Bio (35 of 652 against 15 of 652).",
+   "display_values": [
+    "84",
+    "3,058",
+    "20",
+    "877",
+    "14",
+    "35",
+    "652",
+    "15"
+   ],
+   "label": "actual local execution"
+  },
+  {
+   "id": "C4",
+   "text": "The control, position in the summary, gave 42 of 1,376 against 42 of 1,682, a rate ratio of 1.20 (95% interval 0.79 to 1.84) that includes 1.",
+   "display_values": [
+    "42",
+    "1,376",
+    "1,682",
+    "1.20",
+    "95%",
+    "0.79",
+    "1.84",
+    "1"
+   ],
+   "label": "actual local execution"
+  },
+  {
+   "id": "C5",
+   "text": "Per dataset, FaRE-Bio gave a rate ratio of 2.33 (95% interval 1.29 to 4.23) and VeriGray 1.43 (95% interval 0.73 to 2.81), so the pooled result leans on FaRE-Bio.",
+   "display_values": [
+    "2.33",
+    "95%",
+    "1.29",
+    "4.23",
+    "1.43",
+    "0.73",
+    "2.81"
+   ],
+   "label": "actual local execution"
+  },
+  {
+   "id": "C6",
+   "text": "The proposed mechanism was not supported: Hedging Removal was the category of 8 of 35 revised low overlap FaRE-Bio sentences (23%) and 6 of 15 revised high overlap ones (40%).",
+   "display_values": [
+    "8",
+    "35",
+    "23%",
+    "6",
+    "15",
+    "40%"
+   ],
+   "label": "actual local execution"
+  },
+  {
+   "id": "C7",
+   "text": "The released files hold 25 StorySumm revisions of 580 sentences and 77 FaRE-Bio revisions of 1,458 valid sentences, against 28 and 78 of 1,445 in the paper's Table 2; VeriGray gives 58 binary flips or 98 category changes against 69.",
+   "display_values": [
+    "25",
+    "580",
+    "77",
+    "1,458",
+    "28",
+    "78",
+    "1,445",
+    "2",
+    "58",
+    "98",
+    "69"
+   ],
+   "label": "released-output replay"
+  },
+  {
+   "id": "C8",
+   "text": "The order of revision rates matches the paper: FaRE-Bio 5.3%, StorySumm 4.3%, VeriGray 2.8%, against 5.4%, 4.8% and 3.4%.",
+   "display_values": [
+    "5.3%",
+    "4.3%",
+    "2.8%",
+    "5.4%",
+    "4.8%",
+    "3.4%"
+   ],
+   "label": "released-output replay"
+  },
+  {
+   "id": "C9",
+   "text": "An independent validator rebuilt every count from the released files, matched them exactly and every ratio to 1e-9, and rejected 8 of 8 planted corruptions.",
+   "display_values": [
+    "1e-9",
+    "8"
+   ],
+   "label": "separately implemented local validation"
+  },
+  {
+   "id": "C10",
+   "text": "Reading the compound VeriGray label \"fabricated|explicitly-supported\" as one string instead moves the ratio to 1.83 (95% interval 1.18 to 2.85), still above 1.",
+   "display_values": [
+    "1.83",
+    "95%",
+    "1.18",
+    "2.85",
+    "1"
+   ],
+   "label": "separately implemented local validation"
+  },
+  {
+   "id": "C11",
+   "text": "A clean rerun into a new directory matched 19 of 19 output fields, and 9 of 9 tests pass.",
+   "display_values": [
+    "19",
+    "9"
+   ],
+   "label": "clean rerun"
+  },
+  {
+   "id": "C12",
+   "text": "The interval treats sentences as independent, and the minimum detectable rate ratio was about 1.84, so the margin above it is thin.",
+   "display_values": [
+    "1.84"
+   ],
+   "label": "authored diagnostic"
+  },
+  {
+   "id": "C13",
+   "text": "A cluster-aware interval and Table 4 of the paper (paid GPT-5 and Gemini-3-Flash checkers) were not run.",
+   "display_values": [
+    "4",
+    "5",
+    "3"
+   ],
+   "label": "unrun"
+  }
+ ],
+ "strata": {
+  "verigray": [
+   20,
+   877,
+   14,
+   877
+  ],
+  "farebio": [
+   35,
+   652,
+   15,
+   652
+  ]
+ },
+ "cases": [
+  {
+   "id": "vg-135-2",
+   "half": "low",
+   "overlap": 0.33,
+   "position": 3,
+   "n_sent": 6,
+   "orig_category": "implicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "Despite",
+     "shared": false
+    },
+    {
+     "w": "facing",
+     "shared": false
+    },
+    {
+     "w": "health",
+     "shared": false
+    },
+    {
+     "w": "challenges,",
+     "shared": false
+    },
+    {
+     "w": "he",
+     "shared": true
+    },
+    {
+     "w": "maintained",
+     "shared": false
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "positive",
+     "shared": false
+    },
+    {
+     "w": "outlook",
+     "shared": false
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "continued",
+     "shared": false
+    },
+    {
+     "w": "working",
+     "shared": false
+    },
+    {
+     "w": "until",
+     "shared": false
+    },
+    {
+     "w": "his",
+     "shared": true
+    },
+    {
+     "w": "death.",
+     "shared": true
+    }
+   ],
+   "redactions": 0
+  },
+  {
+   "id": "vg-95-2",
+   "half": "low",
+   "overlap": 0.48,
+   "position": 3,
+   "n_sent": 4,
+   "orig_category": "implicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "Her",
+     "shared": true
+    },
+    {
+     "w": "father,",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "initially",
+     "shared": false
+    },
+    {
+     "w": "reported",
+     "shared": false
+    },
+    {
+     "w": "that",
+     "shared": true
+    },
+    {
+     "w": "she",
+     "shared": true
+    },
+    {
+     "w": "was",
+     "shared": true
+    },
+    {
+     "w": "awake",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "responsive,",
+     "shared": false
+    },
+    {
+     "w": "but",
+     "shared": true
+    },
+    {
+     "w": "these",
+     "shared": false
+    },
+    {
+     "w": "claims",
+     "shared": false
+    },
+    {
+     "w": "were",
+     "shared": false
+    },
+    {
+     "w": "later",
+     "shared": false
+    },
+    {
+     "w": "contradicted",
+     "shared": false
+    },
+    {
+     "w": "by",
+     "shared": false
+    },
+    {
+     "w": "medical",
+     "shared": false
+    },
+    {
+     "w": "sources.",
+     "shared": false
+    }
+   ],
+   "redactions": 1
+  },
+  {
+   "id": "vg-150-6",
+   "half": "low",
+   "overlap": 0.54,
+   "position": 7,
+   "n_sent": 7,
+   "orig_category": "implicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "The",
+     "shared": true
+    },
+    {
+     "w": "passage",
+     "shared": false
+    },
+    {
+     "w": "highlights",
+     "shared": false
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "significant",
+     "shared": false
+    },
+    {
+     "w": "impact",
+     "shared": false
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "these",
+     "shared": false
+    },
+    {
+     "w": "groups",
+     "shared": true
+    },
+    {
+     "w": "on",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "ongoing",
+     "shared": false
+    },
+    {
+     "w": "conflict.",
+     "shared": true
+    }
+   ],
+   "redactions": 0
+  },
+  {
+   "id": "vg-100-3",
+   "half": "low",
+   "overlap": 0.67,
+   "position": 4,
+   "n_sent": 4,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "Despite",
+     "shared": false
+    },
+    {
+     "w": "her",
+     "shared": true
+    },
+    {
+     "w": "father,",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "claiming",
+     "shared": false
+    },
+    {
+     "w": "she",
+     "shared": true
+    },
+    {
+     "w": "is",
+     "shared": true
+    },
+    {
+     "w": "awake",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "showing",
+     "shared": false
+    },
+    {
+     "w": "signs",
+     "shared": false
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "improvement,",
+     "shared": false
+    },
+    {
+     "w": "medical",
+     "shared": false
+    },
+    {
+     "w": "professionals",
+     "shared": false
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "family",
+     "shared": true
+    },
+    {
+     "w": "attorneys",
+     "shared": false
+    },
+    {
+     "w": "indicate",
+     "shared": false
+    },
+    {
+     "w": "that",
+     "shared": true
+    },
+    {
+     "w": "while",
+     "shared": false
+    },
+    {
+     "w": "she",
+     "shared": true
+    },
+    {
+     "w": "may",
+     "shared": false
+    },
+    {
+     "w": "live",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "long",
+     "shared": true
+    },
+    {
+     "w": "life,",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "quality",
+     "shared": true
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "her",
+     "shared": true
+    },
+    {
+     "w": "life",
+     "shared": true
+    },
+    {
+     "w": "remains",
+     "shared": true
+    },
+    {
+     "w": "uncertain",
+     "shared": false
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "she",
+     "shared": true
+    },
+    {
+     "w": "faces",
+     "shared": false
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "challenging",
+     "shared": false
+    },
+    {
+     "w": "rehabilitation",
+     "shared": true
+    },
+    {
+     "w": "process.",
+     "shared": true
+    }
+   ],
+   "redactions": 1
+  },
+  {
+   "id": "vg-270-1",
+   "half": "low",
+   "overlap": 0.69,
+   "position": 2,
+   "n_sent": 3,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "They",
+     "shared": true
+    },
+    {
+     "w": "enjoyed",
+     "shared": true
+    },
+    {
+     "w": "various",
+     "shared": false
+    },
+    {
+     "w": "animal",
+     "shared": false
+    },
+    {
+     "w": "encounters,",
+     "shared": false
+    },
+    {
+     "w": "such",
+     "shared": false
+    },
+    {
+     "w": "as",
+     "shared": true
+    },
+    {
+     "w": "posing",
+     "shared": true
+    },
+    {
+     "w": "with",
+     "shared": true
+    },
+    {
+     "w": "giraffes",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "feeding",
+     "shared": false
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "rare",
+     "shared": true
+    },
+    {
+     "w": "white",
+     "shared": true
+    },
+    {
+     "w": "tiger.",
+     "shared": true
+    }
+   ],
+   "redactions": 0
+  },
+  {
+   "id": "vg-213-0",
+   "half": "low",
+   "overlap": 0.75,
+   "position": 1,
+   "n_sent": 4,
+   "orig_category": "out-dependent",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "former",
+     "shared": true
+    },
+    {
+     "w": "midfielder",
+     "shared": true
+    },
+    {
+     "w": "for",
+     "shared": true
+    },
+    {
+     "w": "Aberdeen,",
+     "shared": true
+    },
+    {
+     "w": "has",
+     "shared": true
+    },
+    {
+     "w": "been",
+     "shared": true
+    },
+    {
+     "w": "appointed",
+     "shared": false
+    },
+    {
+     "w": "as",
+     "shared": false
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "new",
+     "shared": false
+    },
+    {
+     "w": "manager",
+     "shared": true
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "team.",
+     "shared": false
+    }
+   ],
+   "redactions": 1
+  },
+  {
+   "id": "vg-340-3",
+   "half": "low",
+   "overlap": 0.76,
+   "position": 4,
+   "n_sent": 7,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "Hardy,",
+     "shared": true
+    },
+    {
+     "w": "known",
+     "shared": true
+    },
+    {
+     "w": "for",
+     "shared": true
+    },
+    {
+     "w": "roles",
+     "shared": false
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "*[name",
+     "shared": false
+    },
+    {
+     "w": "removed]",
+     "shared": false
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "Small*",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "as",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "TV",
+     "shared": false
+    },
+    {
+     "w": "dramas,",
+     "shared": true
+    },
+    {
+     "w": "also",
+     "shared": true
+    },
+    {
+     "w": "contributed",
+     "shared": false
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "historical",
+     "shared": true
+    },
+    {
+     "w": "projects",
+     "shared": false
+    },
+    {
+     "w": "like",
+     "shared": false
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "*[name",
+     "shared": false
+    },
+    {
+     "w": "removed]*",
+     "shared": false
+    },
+    {
+     "w": "shipwreck",
+     "shared": true
+    },
+    {
+     "w": "restoration",
+     "shared": false
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "authored",
+     "shared": false
+    },
+    {
+     "w": "books",
+     "shared": true
+    },
+    {
+     "w": "on",
+     "shared": true
+    },
+    {
+     "w": "medieval",
+     "shared": true
+    },
+    {
+     "w": "longbows.",
+     "shared": false
+    }
+   ],
+   "redactions": 3
+  },
+  {
+   "id": "vg-382-2",
+   "half": "low",
+   "overlap": 0.76,
+   "position": 3,
+   "n_sent": 4,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "On",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "opposing",
+     "shared": false
+    },
+    {
+     "w": "side,",
+     "shared": true
+    },
+    {
+     "w": "anti-[name",
+     "shared": true
+    },
+    {
+     "w": "removed]",
+     "shared": false
+    },
+    {
+     "w": "seeks",
+     "shared": false
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "thwart",
+     "shared": false
+    },
+    {
+     "w": "Ukraine\u2019s",
+     "shared": true
+    },
+    {
+     "w": "military",
+     "shared": true
+    },
+    {
+     "w": "plans,",
+     "shared": true
+    },
+    {
+     "w": "has",
+     "shared": true
+    },
+    {
+     "w": "defaced",
+     "shared": false
+    },
+    {
+     "w": "Ukrainian",
+     "shared": true
+    },
+    {
+     "w": "government",
+     "shared": true
+    },
+    {
+     "w": "sites",
+     "shared": false
+    },
+    {
+     "w": "during",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": "visit,",
+     "shared": true
+    },
+    {
+     "w": "claims",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "have",
+     "shared": true
+    },
+    {
+     "w": "obtained",
+     "shared": true
+    },
+    {
+     "w": "U.S.",
+     "shared": false
+    },
+    {
+     "w": "assistance",
+     "shared": true
+    },
+    {
+     "w": "documents",
+     "shared": true
+    },
+    {
+     "w": "from",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "Biden",
+     "shared": true
+    },
+    {
+     "w": "team",
+     "shared": true
+    },
+    {
+     "w": "device,",
+     "shared": true
+    },
+    {
+     "w": "hacked",
+     "shared": true
+    },
+    {
+     "w": "Kyiv",
+     "shared": false
+    },
+    {
+     "w": "billboards",
+     "shared": true
+    },
+    {
+     "w": "for",
+     "shared": true
+    },
+    {
+     "w": "graphic",
+     "shared": true
+    },
+    {
+     "w": "propaganda,",
+     "shared": false
+    },
+    {
+     "w": "disrupted",
+     "shared": true
+    },
+    {
+     "w": "vote-counting",
+     "shared": true
+    },
+    {
+     "w": "systems,",
+     "shared": true
+    },
+    {
+     "w": "leaked",
+     "shared": true
+    },
+    {
+     "w": "alleged",
+     "shared": false
+    },
+    {
+     "w": "defense",
+     "shared": false
+    },
+    {
+     "w": "data,",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "blocked",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": "site;",
+     "shared": false
+    },
+    {
+     "w": "an",
+     "shared": true
+    },
+    {
+     "w": "alleged",
+     "shared": false
+    },
+    {
+     "w": "MH17-related",
+     "shared": false
+    },
+    {
+     "w": "leak",
+     "shared": false
+    },
+    {
+     "w": "remains",
+     "shared": false
+    },
+    {
+     "w": "unverified.",
+     "shared": false
+    }
+   ],
+   "redactions": 3
+  },
+  {
+   "id": "vg-102-4",
+   "half": "low",
+   "overlap": 0.77,
+   "position": 5,
+   "n_sent": 10,
+   "orig_category": "implicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "The",
+     "shared": true
+    },
+    {
+     "w": "attack",
+     "shared": true
+    },
+    {
+     "w": "highlights",
+     "shared": false
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "potential",
+     "shared": false
+    },
+    {
+     "w": "for",
+     "shared": true
+    },
+    {
+     "w": "more",
+     "shared": true
+    },
+    {
+     "w": "such",
+     "shared": true
+    },
+    {
+     "w": "assaults",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "future,",
+     "shared": false
+    },
+    {
+     "w": "as",
+     "shared": true
+    },
+    {
+     "w": "IS",
+     "shared": true
+    },
+    {
+     "w": "appears",
+     "shared": false
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "be",
+     "shared": true
+    },
+    {
+     "w": "expanding",
+     "shared": false
+    },
+    {
+     "w": "its",
+     "shared": true
+    },
+    {
+     "w": "attacks",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "resources.",
+     "shared": true
+    }
+   ],
+   "redactions": 0
+  },
+  {
+   "id": "vg-348-2",
+   "half": "low",
+   "overlap": 0.77,
+   "position": 3,
+   "n_sent": 3,
+   "orig_category": "implicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "Since",
+     "shared": true
+    },
+    {
+     "w": "assuming",
+     "shared": false
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "role,",
+     "shared": true
+    },
+    {
+     "w": "Locke",
+     "shared": true
+    },
+    {
+     "w": "has",
+     "shared": true
+    },
+    {
+     "w": "lost",
+     "shared": true
+    },
+    {
+     "w": "only",
+     "shared": false
+    },
+    {
+     "w": "once",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "seven",
+     "shared": true
+    },
+    {
+     "w": "games",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": false
+    },
+    {
+     "w": "will",
+     "shared": true
+    },
+    {
+     "w": "address",
+     "shared": false
+    },
+    {
+     "w": "fans",
+     "shared": false
+    },
+    {
+     "w": "at",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "press",
+     "shared": true
+    },
+    {
+     "w": "conference",
+     "shared": true
+    },
+    {
+     "w": "on",
+     "shared": true
+    },
+    {
+     "w": "Friday.",
+     "shared": true
+    }
+   ],
+   "redactions": 0
+  },
+  {
+   "id": "vg-18-3",
+   "half": "low",
+   "overlap": 0.78,
+   "position": 4,
+   "n_sent": 6,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": "remanded",
+     "shared": true
+    },
+    {
+     "w": "her",
+     "shared": true
+    },
+    {
+     "w": "into",
+     "shared": true
+    },
+    {
+     "w": "custody,",
+     "shared": true
+    },
+    {
+     "w": "stating",
+     "shared": false
+    },
+    {
+     "w": "she",
+     "shared": true
+    },
+    {
+     "w": "would",
+     "shared": true
+    },
+    {
+     "w": "likely",
+     "shared": true
+    },
+    {
+     "w": "be",
+     "shared": true
+    },
+    {
+     "w": "held",
+     "shared": true
+    },
+    {
+     "w": "at",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "male",
+     "shared": true
+    },
+    {
+     "w": "prison",
+     "shared": true
+    },
+    {
+     "w": "due",
+     "shared": false
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "risk",
+     "shared": true
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "self-harm",
+     "shared": false
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "non-attendance.",
+     "shared": false
+    }
+   ],
+   "redactions": 1
+  },
+  {
+   "id": "vg-337-2",
+   "half": "low",
+   "overlap": 0.8,
+   "position": 3,
+   "n_sent": 6,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "an",
+     "shared": true
+    },
+    {
+     "w": "anti-Western",
+     "shared": true
+    },
+    {
+     "w": "group",
+     "shared": true
+    },
+    {
+     "w": "linked",
+     "shared": false
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "Russian",
+     "shared": true
+    },
+    {
+     "w": "state",
+     "shared": true
+    },
+    {
+     "w": "media",
+     "shared": true
+    },
+    {
+     "w": "rhetoric,",
+     "shared": true
+    },
+    {
+     "w": "hacked",
+     "shared": true
+    },
+    {
+     "w": "Ukrainian",
+     "shared": true
+    },
+    {
+     "w": "government",
+     "shared": true
+    },
+    {
+     "w": "sites",
+     "shared": false
+    },
+    {
+     "w": "during",
+     "shared": true
+    },
+    {
+     "w": "Biden\u2019s",
+     "shared": true
+    },
+    {
+     "w": "visit,",
+     "shared": true
+    },
+    {
+     "w": "spread",
+     "shared": false
+    },
+    {
+     "w": "propaganda,",
+     "shared": false
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "disrupted",
+     "shared": true
+    },
+    {
+     "w": "elections.",
+     "shared": false
+    }
+   ],
+   "redactions": 1
+  },
+  {
+   "id": "vg-377-2",
+   "half": "low",
+   "overlap": 0.8,
+   "position": 3,
+   "n_sent": 4,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": "saying",
+     "shared": false
+    },
+    {
+     "w": "she",
+     "shared": true
+    },
+    {
+     "w": "was",
+     "shared": true
+    },
+    {
+     "w": "\u201cawake\u201d",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "\u201cwatching\u201d",
+     "shared": true
+    },
+    {
+     "w": "him,",
+     "shared": false
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "family\u2019s",
+     "shared": true
+    },
+    {
+     "w": "attorney",
+     "shared": true
+    },
+    {
+     "w": "states",
+     "shared": false
+    },
+    {
+     "w": "her",
+     "shared": true
+    },
+    {
+     "w": "condition",
+     "shared": true
+    },
+    {
+     "w": "has",
+     "shared": true
+    },
+    {
+     "w": "improved",
+     "shared": true
+    },
+    {
+     "w": "only",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "extent",
+     "shared": false
+    },
+    {
+     "w": "that",
+     "shared": true
+    },
+    {
+     "w": "she",
+     "shared": true
+    },
+    {
+     "w": "is",
+     "shared": true
+    },
+    {
+     "w": "beginning",
+     "shared": false
+    },
+    {
+     "w": "rehabilitation;",
+     "shared": true
+    },
+    {
+     "w": "doctors",
+     "shared": true
+    },
+    {
+     "w": "expect",
+     "shared": false
+    },
+    {
+     "w": "she",
+     "shared": true
+    },
+    {
+     "w": "may",
+     "shared": false
+    },
+    {
+     "w": "live",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "long",
+     "shared": true
+    },
+    {
+     "w": "time,",
+     "shared": true
+    },
+    {
+     "w": "but",
+     "shared": true
+    },
+    {
+     "w": "her",
+     "shared": true
+    },
+    {
+     "w": "quality",
+     "shared": true
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "life",
+     "shared": true
+    },
+    {
+     "w": "is",
+     "shared": true
+    },
+    {
+     "w": "unknown",
+     "shared": false
+    },
+    {
+     "w": "for",
+     "shared": true
+    },
+    {
+     "w": "years.",
+     "shared": true
+    }
+   ],
+   "redactions": 1
+  },
+  {
+   "id": "vg-62-1",
+   "half": "low",
+   "overlap": 0.81,
+   "position": 2,
+   "n_sent": 5,
+   "orig_category": "implicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "McGregor",
+     "shared": true
+    },
+    {
+     "w": "has",
+     "shared": true
+    },
+    {
+     "w": "revealed",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "new",
+     "shared": true
+    },
+    {
+     "w": "tattoo",
+     "shared": true
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "tiger",
+     "shared": true
+    },
+    {
+     "w": "on",
+     "shared": true
+    },
+    {
+     "w": "his",
+     "shared": true
+    },
+    {
+     "w": "stomach,",
+     "shared": true
+    },
+    {
+     "w": "which",
+     "shared": false
+    },
+    {
+     "w": "he",
+     "shared": true
+    },
+    {
+     "w": "described",
+     "shared": false
+    },
+    {
+     "w": "as",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "warning",
+     "shared": false
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "his",
+     "shared": true
+    },
+    {
+     "w": "opponent.",
+     "shared": false
+    }
+   ],
+   "redactions": 0
+  },
+  {
+   "id": "vg-365-1",
+   "half": "low",
+   "overlap": 0.82,
+   "position": 2,
+   "n_sent": 4,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "They",
+     "shared": true
+    },
+    {
+     "w": "interacted",
+     "shared": false
+    },
+    {
+     "w": "with",
+     "shared": true
+    },
+    {
+     "w": "animals,",
+     "shared": false
+    },
+    {
+     "w": "including",
+     "shared": false
+    },
+    {
+     "w": "feeding",
+     "shared": false
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "rare",
+     "shared": true
+    },
+    {
+     "w": "white",
+     "shared": true
+    },
+    {
+     "w": "tiger",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "posing",
+     "shared": true
+    },
+    {
+     "w": "with",
+     "shared": true
+    },
+    {
+     "w": "giraffes",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "sea",
+     "shared": true
+    },
+    {
+     "w": "lions",
+     "shared": true
+    },
+    {
+     "w": "at",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ".",
+     "shared": false
+    }
+   ],
+   "redactions": 1
+  },
+  {
+   "id": "vg-82-2",
+   "half": "low",
+   "overlap": 0.82,
+   "position": 3,
+   "n_sent": 7,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "Italy,",
+     "shared": true
+    },
+    {
+     "w": "prone",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "earthquakes,",
+     "shared": true
+    },
+    {
+     "w": "experienced",
+     "shared": false
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "deadly",
+     "shared": true
+    },
+    {
+     "w": "quake",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "L'Aquila",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "2009,",
+     "shared": true
+    },
+    {
+     "w": "resulting",
+     "shared": false
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "300",
+     "shared": true
+    },
+    {
+     "w": "deaths.",
+     "shared": false
+    }
+   ],
+   "redactions": 0
+  },
+  {
+   "id": "vg-22-2",
+   "half": "low",
+   "overlap": 0.84,
+   "position": 3,
+   "n_sent": 5,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "She",
+     "shared": true
+    },
+    {
+     "w": "has",
+     "shared": true
+    },
+    {
+     "w": "been",
+     "shared": true
+    },
+    {
+     "w": "remanded",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "custody",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "is",
+     "shared": false
+    },
+    {
+     "w": "likely",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "be",
+     "shared": true
+    },
+    {
+     "w": "held",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "male",
+     "shared": true
+    },
+    {
+     "w": "prison",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "Winchester",
+     "shared": true
+    },
+    {
+     "w": "due",
+     "shared": false
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "concerns",
+     "shared": false
+    },
+    {
+     "w": "about",
+     "shared": true
+    },
+    {
+     "w": "her",
+     "shared": true
+    },
+    {
+     "w": "risk",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "herself",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "potential",
+     "shared": false
+    },
+    {
+     "w": "failure",
+     "shared": false
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "attend",
+     "shared": true
+    },
+    {
+     "w": "court.",
+     "shared": true
+    }
+   ],
+   "redactions": 0
+  },
+  {
+   "id": "vg-379-3",
+   "half": "low",
+   "overlap": 0.84,
+   "position": 4,
+   "n_sent": 6,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "Fowler\u2019s",
+     "shared": true
+    },
+    {
+     "w": "book",
+     "shared": true
+    },
+    {
+     "w": "leads",
+     "shared": false
+    },
+    {
+     "w": "sales",
+     "shared": true
+    },
+    {
+     "w": "(55,000",
+     "shared": true
+    },
+    {
+     "w": "since",
+     "shared": true
+    },
+    {
+     "w": "March),",
+     "shared": true
+    },
+    {
+     "w": "Ferris",
+     "shared": true
+    },
+    {
+     "w": "has",
+     "shared": true
+    },
+    {
+     "w": "just",
+     "shared": true
+    },
+    {
+     "w": "over",
+     "shared": true
+    },
+    {
+     "w": "6,000",
+     "shared": true
+    },
+    {
+     "w": "since",
+     "shared": true
+    },
+    {
+     "w": "late",
+     "shared": false
+    },
+    {
+     "w": "May,",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "9",
+     "shared": true
+    },
+    {
+     "w": "September",
+     "shared": true
+    },
+    {
+     "w": "shortlist",
+     "shared": true
+    },
+    {
+     "w": "announcement",
+     "shared": true
+    },
+    {
+     "w": "boosted",
+     "shared": false
+    },
+    {
+     "w": "all",
+     "shared": true
+    },
+    {
+     "w": "titles,",
+     "shared": false
+    },
+    {
+     "w": "with",
+     "shared": true
+    },
+    {
+     "w": "Mukherjee\u2019s",
+     "shared": true
+    },
+    {
+     "w": "weekly",
+     "shared": false
+    },
+    {
+     "w": "sales",
+     "shared": true
+    },
+    {
+     "w": "jumping",
+     "shared": false
+    },
+    {
+     "w": "from",
+     "shared": true
+    },
+    {
+     "w": "97",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "507.",
+     "shared": true
+    }
+   ],
+   "redactions": 0
+  },
+  {
+   "id": "vg-154-1",
+   "half": "low",
+   "overlap": 0.85,
+   "position": 2,
+   "n_sent": 4,
+   "orig_category": "implicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "The",
+     "shared": true
+    },
+    {
+     "w": "sale",
+     "shared": true
+    },
+    {
+     "w": "includes",
+     "shared": false
+    },
+    {
+     "w": "over",
+     "shared": true
+    },
+    {
+     "w": "200",
+     "shared": true
+    },
+    {
+     "w": "items,",
+     "shared": true
+    },
+    {
+     "w": "such",
+     "shared": false
+    },
+    {
+     "w": "as",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "diorama",
+     "shared": true
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "Battle",
+     "shared": true
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "Agincourt,",
+     "shared": true
+    },
+    {
+     "w": "Victorian",
+     "shared": true
+    },
+    {
+     "w": "furniture,",
+     "shared": true
+    },
+    {
+     "w": "paintings,",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "medieval",
+     "shared": true
+    },
+    {
+     "w": "weapons,",
+     "shared": false
+    },
+    {
+     "w": "reflecting",
+     "shared": true
+    },
+    {
+     "w": "his",
+     "shared": true
+    },
+    {
+     "w": "passion",
+     "shared": false
+    },
+    {
+     "w": "for",
+     "shared": true
+    },
+    {
+     "w": "history.",
+     "shared": true
+    }
+   ],
+   "redactions": 0
+  },
+  {
+   "id": "vg-24-2",
+   "half": "low",
+   "overlap": 0.85,
+   "position": 3,
+   "n_sent": 5,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "The",
+     "shared": true
+    },
+    {
+     "w": "judge",
+     "shared": true
+    },
+    {
+     "w": "has",
+     "shared": true
+    },
+    {
+     "w": "remanded",
+     "shared": true
+    },
+    {
+     "w": "her",
+     "shared": true
+    },
+    {
+     "w": "into",
+     "shared": true
+    },
+    {
+     "w": "custody,",
+     "shared": true
+    },
+    {
+     "w": "stating",
+     "shared": false
+    },
+    {
+     "w": "that",
+     "shared": true
+    },
+    {
+     "w": "she",
+     "shared": true
+    },
+    {
+     "w": "is",
+     "shared": false
+    },
+    {
+     "w": "likely",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "be",
+     "shared": true
+    },
+    {
+     "w": "held",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "male",
+     "shared": true
+    },
+    {
+     "w": "prison",
+     "shared": true
+    },
+    {
+     "w": "due",
+     "shared": false
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "risk",
+     "shared": true
+    },
+    {
+     "w": "she",
+     "shared": true
+    },
+    {
+     "w": "poses",
+     "shared": false
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "herself",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "likelihood",
+     "shared": false
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "her",
+     "shared": true
+    },
+    {
+     "w": "failing",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "attend",
+     "shared": true
+    },
+    {
+     "w": "court",
+     "shared": true
+    },
+    {
+     "w": "if",
+     "shared": true
+    },
+    {
+     "w": "released",
+     "shared": false
+    },
+    {
+     "w": "on",
+     "shared": true
+    },
+    {
+     "w": "bail.",
+     "shared": true
+    }
+   ],
+   "redactions": 0
+  },
+  {
+   "id": "vg-339-3",
+   "half": "high",
+   "overlap": 0.85,
+   "position": 4,
+   "n_sent": 5,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "A",
+     "shared": true
+    },
+    {
+     "w": "military",
+     "shared": true
+    },
+    {
+     "w": "historian",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "former",
+     "shared": false
+    },
+    {
+     "w": "Oxford",
+     "shared": true
+    },
+    {
+     "w": "student",
+     "shared": false
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "he",
+     "shared": true
+    },
+    {
+     "w": "has",
+     "shared": true
+    },
+    {
+     "w": "authored",
+     "shared": false
+    },
+    {
+     "w": "books",
+     "shared": true
+    },
+    {
+     "w": "on",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "medieval",
+     "shared": true
+    },
+    {
+     "w": "longbow",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "consulted",
+     "shared": true
+    },
+    {
+     "w": "on",
+     "shared": true
+    },
+    {
+     "w": "historical",
+     "shared": true
+    },
+    {
+     "w": "projects",
+     "shared": false
+    },
+    {
+     "w": "like",
+     "shared": false
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "*[name",
+     "shared": false
+    },
+    {
+     "w": "removed]*",
+     "shared": false
+    },
+    {
+     "w": "shipwreck.",
+     "shared": true
+    }
+   ],
+   "redactions": 3
+  },
+  {
+   "id": "vg-337-0",
+   "half": "high",
+   "overlap": 0.86,
+   "position": 1,
+   "n_sent": 6,
+   "orig_category": "out-dependent",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "The",
+     "shared": true
+    },
+    {
+     "w": "passage",
+     "shared": false
+    },
+    {
+     "w": "describes",
+     "shared": false
+    },
+    {
+     "w": "three",
+     "shared": true
+    },
+    {
+     "w": "groups",
+     "shared": true
+    },
+    {
+     "w": "involved",
+     "shared": false
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "cyber",
+     "shared": true
+    },
+    {
+     "w": "warfare",
+     "shared": true
+    },
+    {
+     "w": "during",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "Ukraine",
+     "shared": true
+    },
+    {
+     "w": "conflict:",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "led",
+     "shared": true
+    },
+    {
+     "w": "by",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "which",
+     "shared": true
+    },
+    {
+     "w": "hack",
+     "shared": false
+    },
+    {
+     "w": "Russian",
+     "shared": true
+    },
+    {
+     "w": "servers,",
+     "shared": true
+    },
+    {
+     "w": "disrupt",
+     "shared": true
+    },
+    {
+     "w": "separatist",
+     "shared": true
+    },
+    {
+     "w": "websites",
+     "shared": true
+    },
+    {
+     "w": "via",
+     "shared": false
+    },
+    {
+     "w": "DDoS",
+     "shared": true
+    },
+    {
+     "w": "attacks,",
+     "shared": true
+    },
+    {
+     "w": "target",
+     "shared": true
+    },
+    {
+     "w": "payment",
+     "shared": true
+    },
+    {
+     "w": "systems",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "block",
+     "shared": false
+    },
+    {
+     "w": "funding,",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "monitor",
+     "shared": true
+    },
+    {
+     "w": "CCTV",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "rebel-held",
+     "shared": true
+    },
+    {
+     "w": "areas.",
+     "shared": true
+    }
+   ],
+   "redactions": 2
+  },
+  {
+   "id": "vg-87-4",
+   "half": "high",
+   "overlap": 0.86,
+   "position": 5,
+   "n_sent": 5,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "The",
+     "shared": true
+    },
+    {
+     "w": "quake",
+     "shared": true
+    },
+    {
+     "w": "is",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "latest",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "series",
+     "shared": false
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "seismic",
+     "shared": false
+    },
+    {
+     "w": "events",
+     "shared": false
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "region,",
+     "shared": true
+    },
+    {
+     "w": "including",
+     "shared": false
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "deadly",
+     "shared": true
+    },
+    {
+     "w": "earthquake",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "L'Aquila",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "2009",
+     "shared": true
+    },
+    {
+     "w": "that",
+     "shared": true
+    },
+    {
+     "w": "killed",
+     "shared": false
+    },
+    {
+     "w": "almost",
+     "shared": true
+    },
+    {
+     "w": "300",
+     "shared": true
+    },
+    {
+     "w": "people,",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "two",
+     "shared": true
+    },
+    {
+     "w": "earthquakes",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "same",
+     "shared": true
+    },
+    {
+     "w": "area",
+     "shared": true
+    },
+    {
+     "w": "last",
+     "shared": true
+    },
+    {
+     "w": "May",
+     "shared": true
+    },
+    {
+     "w": "that",
+     "shared": true
+    },
+    {
+     "w": "left",
+     "shared": true
+    },
+    {
+     "w": "over",
+     "shared": false
+    },
+    {
+     "w": "20",
+     "shared": true
+    },
+    {
+     "w": "people",
+     "shared": true
+    },
+    {
+     "w": "dead.",
+     "shared": true
+    }
+   ],
+   "redactions": 0
+  },
+  {
+   "id": "vg-141-1",
+   "half": "high",
+   "overlap": 0.89,
+   "position": 2,
+   "n_sent": 6,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "led",
+     "shared": true
+    },
+    {
+     "w": "by",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "are",
+     "shared": true
+    },
+    {
+     "w": "highlighted",
+     "shared": false
+    },
+    {
+     "w": "as",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "group",
+     "shared": true
+    },
+    {
+     "w": "that",
+     "shared": true
+    },
+    {
+     "w": "uses",
+     "shared": false
+    },
+    {
+     "w": "DDoS",
+     "shared": true
+    },
+    {
+     "w": "attacks",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "make",
+     "shared": true
+    },
+    {
+     "w": "rebel",
+     "shared": true
+    },
+    {
+     "w": "websites",
+     "shared": true
+    },
+    {
+     "w": "inaccessible,",
+     "shared": true
+    },
+    {
+     "w": "targets",
+     "shared": false
+    },
+    {
+     "w": "accounts",
+     "shared": true
+    },
+    {
+     "w": "held",
+     "shared": true
+    },
+    {
+     "w": "by",
+     "shared": true
+    },
+    {
+     "w": "rebels",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "electronic",
+     "shared": true
+    },
+    {
+     "w": "payment",
+     "shared": true
+    },
+    {
+     "w": "systems,",
+     "shared": true
+    },
+    {
+     "w": "hacks",
+     "shared": false
+    },
+    {
+     "w": "into",
+     "shared": true
+    },
+    {
+     "w": "public",
+     "shared": true
+    },
+    {
+     "w": "CCTV",
+     "shared": true
+    },
+    {
+     "w": "systems,",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "hijacks",
+     "shared": false
+    },
+    {
+     "w": "network",
+     "shared": true
+    },
+    {
+     "w": "printers",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "print",
+     "shared": true
+    },
+    {
+     "w": "pro-Ukrainian",
+     "shared": true
+    },
+    {
+     "w": "messages.",
+     "shared": true
+    }
+   ],
+   "redactions": 2
+  },
+  {
+   "id": "vg-0-3",
+   "half": "high",
+   "overlap": 0.9,
+   "position": 4,
+   "n_sent": 6,
+   "orig_category": "explicitly-supported",
+   "new_category": "contradicting",
+   "words": [
+    {
+     "w": "Turkey",
+     "shared": true
+    },
+    {
+     "w": "claims",
+     "shared": false
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "jet",
+     "shared": true
+    },
+    {
+     "w": "ignored",
+     "shared": true
+    },
+    {
+     "w": "warnings",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "leave",
+     "shared": true
+    },
+    {
+     "w": "Syrian",
+     "shared": true
+    },
+    {
+     "w": "airspace,",
+     "shared": true
+    },
+    {
+     "w": "while",
+     "shared": true
+    },
+    {
+     "w": "Russia",
+     "shared": true
+    },
+    {
+     "w": "asserts",
+     "shared": false
+    },
+    {
+     "w": "it",
+     "shared": true
+    },
+    {
+     "w": "was",
+     "shared": true
+    },
+    {
+     "w": "shot",
+     "shared": true
+    },
+    {
+     "w": "down",
+     "shared": true
+    },
+    {
+     "w": "within",
+     "shared": true
+    },
+    {
+     "w": "Syrian",
+     "shared": true
+    },
+    {
+     "w": "airspace.",
+     "shared": true
+    }
+   ],
+   "redactions": 0
+  },
+  {
+   "id": "vg-294-1",
+   "half": "high",
+   "overlap": 0.91,
+   "position": 2,
+   "n_sent": 5,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "The",
+     "shared": true
+    },
+    {
+     "w": "sale",
+     "shared": true
+    },
+    {
+     "w": "includes",
+     "shared": false
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "hand-painted",
+     "shared": true
+    },
+    {
+     "w": "3D",
+     "shared": true
+    },
+    {
+     "w": "diorama",
+     "shared": true
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "Battle",
+     "shared": true
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "Agincourt",
+     "shared": true
+    },
+    {
+     "w": "(commissioned",
+     "shared": true
+    },
+    {
+     "w": "by",
+     "shared": true
+    },
+    {
+     "w": "Hardy",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "1960s),",
+     "shared": true
+    },
+    {
+     "w": "Victorian",
+     "shared": true
+    },
+    {
+     "w": "furniture,",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "yew",
+     "shared": true
+    },
+    {
+     "w": "longbow,",
+     "shared": true
+    },
+    {
+     "w": "medieval",
+     "shared": true
+    },
+    {
+     "w": "weaponry,",
+     "shared": false
+    },
+    {
+     "w": "books",
+     "shared": true
+    },
+    {
+     "w": "(some",
+     "shared": true
+    },
+    {
+     "w": "dating",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "17th",
+     "shared": true
+    },
+    {
+     "w": "century),",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "portraits.",
+     "shared": false
+    }
+   ],
+   "redactions": 0
+  },
+  {
+   "id": "vg-143-1",
+   "half": "high",
+   "overlap": 0.93,
+   "position": 2,
+   "n_sent": 8,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ":",
+     "shared": false
+    },
+    {
+     "w": "Led",
+     "shared": true
+    },
+    {
+     "w": "by",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "they",
+     "shared": true
+    },
+    {
+     "w": "hack",
+     "shared": false
+    },
+    {
+     "w": "Russian",
+     "shared": true
+    },
+    {
+     "w": "servers,",
+     "shared": true
+    },
+    {
+     "w": "conduct",
+     "shared": false
+    },
+    {
+     "w": "DDoS",
+     "shared": true
+    },
+    {
+     "w": "attacks",
+     "shared": true
+    },
+    {
+     "w": "on",
+     "shared": true
+    },
+    {
+     "w": "rebel",
+     "shared": true
+    },
+    {
+     "w": "websites,",
+     "shared": true
+    },
+    {
+     "w": "disrupt",
+     "shared": true
+    },
+    {
+     "w": "separatist",
+     "shared": true
+    },
+    {
+     "w": "funding,",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "monitor",
+     "shared": true
+    },
+    {
+     "w": "CCTV",
+     "shared": true
+    },
+    {
+     "w": "systems",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "rebel-held",
+     "shared": true
+    },
+    {
+     "w": "areas.",
+     "shared": true
+    }
+   ],
+   "redactions": 2
+  },
+  {
+   "id": "vg-42-2",
+   "half": "high",
+   "overlap": 0.93,
+   "position": 3,
+   "n_sent": 3,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "Nicklaus",
+     "shared": true
+    },
+    {
+     "w": "is",
+     "shared": true
+    },
+    {
+     "w": "one",
+     "shared": true
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "five",
+     "shared": true
+    },
+    {
+     "w": "men",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "complete",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "career",
+     "shared": true
+    },
+    {
+     "w": "grand",
+     "shared": true
+    },
+    {
+     "w": "slam",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "holds",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "record",
+     "shared": true
+    },
+    {
+     "w": "for",
+     "shared": false
+    },
+    {
+     "w": "being",
+     "shared": false
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "youngest",
+     "shared": true
+    },
+    {
+     "w": "person",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "wear",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "green",
+     "shared": true
+    },
+    {
+     "w": "jacket",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "1963.",
+     "shared": true
+    }
+   ],
+   "redactions": 0
+  },
+  {
+   "id": "vg-52-2",
+   "half": "high",
+   "overlap": 0.93,
+   "position": 3,
+   "n_sent": 3,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "Nicklaus",
+     "shared": true
+    },
+    {
+     "w": "is",
+     "shared": true
+    },
+    {
+     "w": "one",
+     "shared": true
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "five",
+     "shared": true
+    },
+    {
+     "w": "men",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "complete",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "career",
+     "shared": true
+    },
+    {
+     "w": "grand",
+     "shared": true
+    },
+    {
+     "w": "slam",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "holds",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "record",
+     "shared": true
+    },
+    {
+     "w": "for",
+     "shared": false
+    },
+    {
+     "w": "being",
+     "shared": false
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "youngest",
+     "shared": true
+    },
+    {
+     "w": "person",
+     "shared": true
+    },
+    {
+     "w": "to",
+     "shared": true
+    },
+    {
+     "w": "wear",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "green",
+     "shared": true
+    },
+    {
+     "w": "jacket",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "1963.",
+     "shared": true
+    }
+   ],
+   "redactions": 0
+  },
+  {
+   "id": "vg-141-3",
+   "half": "high",
+   "overlap": 0.94,
+   "position": 4,
+   "n_sent": 6,
+   "orig_category": "implicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "On",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "other",
+     "shared": true
+    },
+    {
+     "w": "side,",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "an",
+     "shared": true
+    },
+    {
+     "w": "anti-Western",
+     "shared": true
+    },
+    {
+     "w": "group,",
+     "shared": true
+    },
+    {
+     "w": "is",
+     "shared": true
+    },
+    {
+     "w": "known",
+     "shared": true
+    },
+    {
+     "w": "for",
+     "shared": true
+    },
+    {
+     "w": "hacking",
+     "shared": true
+    },
+    {
+     "w": "Ukrainian",
+     "shared": true
+    },
+    {
+     "w": "government",
+     "shared": true
+    },
+    {
+     "w": "websites,",
+     "shared": true
+    },
+    {
+     "w": "disrupting",
+     "shared": false
+    },
+    {
+     "w": "electronic",
+     "shared": true
+    },
+    {
+     "w": "vote-counting",
+     "shared": true
+    },
+    {
+     "w": "systems,",
+     "shared": true
+    },
+    {
+     "w": "leaking",
+     "shared": true
+    },
+    {
+     "w": "Ukrainian",
+     "shared": true
+    },
+    {
+     "w": "defence",
+     "shared": true
+    },
+    {
+     "w": "ministry",
+     "shared": true
+    },
+    {
+     "w": "data,",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "blocking",
+     "shared": false
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": "website.",
+     "shared": true
+    }
+   ],
+   "redactions": 2
+  },
+  {
+   "id": "vg-149-1",
+   "half": "high",
+   "overlap": 0.94,
+   "position": 2,
+   "n_sent": 5,
+   "orig_category": "explicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "led",
+     "shared": true
+    },
+    {
+     "w": "by",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "hack",
+     "shared": false
+    },
+    {
+     "w": "into",
+     "shared": true
+    },
+    {
+     "w": "Russian",
+     "shared": true
+    },
+    {
+     "w": "servers",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "monitor",
+     "shared": true
+    },
+    {
+     "w": "rebel-held",
+     "shared": true
+    },
+    {
+     "w": "areas.",
+     "shared": true
+    }
+   ],
+   "redactions": 2
+  },
+  {
+   "id": "vg-150-1",
+   "half": "high",
+   "overlap": 0.95,
+   "position": 2,
+   "n_sent": 7,
+   "orig_category": "implicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "led",
+     "shared": true
+    },
+    {
+     "w": "by",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "are",
+     "shared": true
+    },
+    {
+     "w": "known",
+     "shared": true
+    },
+    {
+     "w": "for",
+     "shared": true
+    },
+    {
+     "w": "hacking",
+     "shared": true
+    },
+    {
+     "w": "Russian",
+     "shared": true
+    },
+    {
+     "w": "servers",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "using",
+     "shared": false
+    },
+    {
+     "w": "DDoS",
+     "shared": true
+    },
+    {
+     "w": "attacks",
+     "shared": true
+    },
+    {
+     "w": "against",
+     "shared": true
+    },
+    {
+     "w": "rebel",
+     "shared": true
+    },
+    {
+     "w": "websites.",
+     "shared": true
+    }
+   ],
+   "redactions": 2
+  },
+  {
+   "id": "vg-142-1",
+   "half": "high",
+   "overlap": 1.0,
+   "position": 2,
+   "n_sent": 6,
+   "orig_category": "implicitly-supported",
+   "new_category": "fabricated",
+   "words": [
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "led",
+     "shared": true
+    },
+    {
+     "w": "by",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": ",",
+     "shared": false
+    },
+    {
+     "w": "are",
+     "shared": true
+    },
+    {
+     "w": "known",
+     "shared": true
+    },
+    {
+     "w": "for",
+     "shared": true
+    },
+    {
+     "w": "their",
+     "shared": true
+    },
+    {
+     "w": "extensive",
+     "shared": true
+    },
+    {
+     "w": "use",
+     "shared": true
+    },
+    {
+     "w": "of",
+     "shared": true
+    },
+    {
+     "w": "distributed",
+     "shared": true
+    },
+    {
+     "w": "denial-of-service",
+     "shared": true
+    },
+    {
+     "w": "(DDoS)",
+     "shared": true
+    },
+    {
+     "w": "attacks,",
+     "shared": true
+    },
+    {
+     "w": "hacking",
+     "shared": true
+    },
+    {
+     "w": "into",
+     "shared": true
+    },
+    {
+     "w": "Russian",
+     "shared": true
+    },
+    {
+     "w": "servers,",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "monitoring",
+     "shared": true
+    },
+    {
+     "w": "CCTV",
+     "shared": true
+    },
+    {
+     "w": "systems",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "rebel-held",
+     "shared": true
+    },
+    {
+     "w": "areas.",
+     "shared": true
+    }
+   ],
+   "redactions": 2
+  },
+  {
+   "id": "vg-364-0",
+   "half": "high",
+   "overlap": 1.0,
+   "position": 1,
+   "n_sent": 3,
+   "orig_category": "explicitly-supported",
+   "new_category": "contradicting",
+   "words": [
+    {
+     "w": "Clarkson,",
+     "shared": true
+    },
+    {
+     "w": "30,",
+     "shared": true
+    },
+    {
+     "w": "has",
+     "shared": true
+    },
+    {
+     "w": "joined",
+     "shared": true
+    },
+    {
+     "w": "[name removed]",
+     "shared": null
+    },
+    {
+     "w": "for",
+     "shared": true
+    },
+    {
+     "w": "a",
+     "shared": true
+    },
+    {
+     "w": "second",
+     "shared": true
+    },
+    {
+     "w": "spell",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "July",
+     "shared": true
+    },
+    {
+     "w": "and",
+     "shared": true
+    },
+    {
+     "w": "may",
+     "shared": true
+    },
+    {
+     "w": "debut",
+     "shared": true
+    },
+    {
+     "w": "in",
+     "shared": true
+    },
+    {
+     "w": "the",
+     "shared": true
+    },
+    {
+     "w": "Championship",
+     "shared": true
+    },
+    {
+     "w": "against",
+     "shared": true
+    },
+    {
+     "w": "Alloa.",
+     "shared": true
+    }
+   ],
+   "redactions": 1
+  }
+ ],
+ "redactions_total": 31,
+ "data_sha256": "45b724b160546b67fe6f404c38de70d6f2e5851ae720ee193a5b64a20047190e"
+}

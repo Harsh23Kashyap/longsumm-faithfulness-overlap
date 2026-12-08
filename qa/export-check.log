@@ -1,0 +1,4 @@
+$ python3 website/tools/check_export.py "qa/exports/faithfulness-case-note.json"
+exit 0
+case note check PASS
+

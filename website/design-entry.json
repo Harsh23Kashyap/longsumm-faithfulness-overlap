@@ -1,0 +1,9 @@
+{
+ "slug": "longsumm-faithfulness-overlap",
+ "institution": "University of Pittsburgh",
+ "area": "NLP: faithfulness annotation of long-form summaries",
+ "accent": "#f2e400",
+ "type_pairing": "Charter text and headings / Gill Sans labels / Courier figures",
+ "archetype": "proof sheet: question and verdict above one annotated summary sentence, with a margin of label changes",
+ "signature": "highlighter marks on the words a summary sentence shares with its source, with a proofreader's strike when the label was revised"
+}

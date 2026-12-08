@@ -1,0 +1,14 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && PYTHONPATH=../../toolkit python3 -m prt heavy -- python3 -c '<run_with_receipt wrapper>' launching ./environment/.venv/bin/python ./scripts/run_primary.py ./results/primary",
+ "started": "2026-12-05T15:24:13Z",
+ "finished": "2026-12-05T15:26:04Z",
+ "exit_code": 0,
+ "outputs": [
+  "results/primary/primary.json",
+  "results/primary/progress.jsonl",
+  "results/primary/run.log",
+  "results/primary-receipt.json.gz"
+ ],
+ "receipts": 1
+}

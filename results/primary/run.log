@@ -1,0 +1,67 @@
+
+{
+ "primary": {
+  "strata_low_vs_high": {
+   "verigray": [
+    20,
+    877,
+    14,
+    877
+   ],
+   "farebio": [
+    35,
+    652,
+    15,
+    652
+   ]
+  },
+  "rr": 1.896551724137931,
+  "lo95": 1.2168964515808132,
+  "hi95": 2.9558048572316764,
+  "verdict": "supported"
+ },
+ "control_position": {
+  "strata_late_vs_early": {
+   "verigray": [
+    14,
+    771,
+    20,
+    983
+   ],
+   "farebio": [
+    28,
+    605,
+    22,
+    699
+   ]
+  },
+  "rr": 1.2030108562225943,
+  "lo95": 0.788440944617448,
+  "hi95": 1.8355656565903216
+ },
+ "mechanism_check_farebio": {
+  "low": {
+   "events": 35,
+   "categorized": 35,
+   "reframing_or_hedging": 8
+  },
+  "high": {
+   "events": 15,
+   "categorized": 15,
+   "reframing_or_hedging": 6
+  }
+ },
+ "per_dataset_rr": {
+  "verigray": [
+   1.4285714285714286,
+   0.7262401344915751,
+   2.8101122887670527
+  ],
+  "farebio": [
+   2.3333333333333335,
+   1.2869170112565786,
+   4.2306103632341845
+  ]
+ }
+}
+

@@ -1,0 +1,30 @@
+{
+ "storysumm": {
+  "sentences": 580,
+  "revised_binary": 25,
+  "revised_false_negative": 21,
+  "at_least_one_no_vote": 103,
+  "no_vote_histogram": {
+   "0": 477,
+   "1": 37,
+   "2": 22,
+   "3": 17,
+   "4": 17
+  },
+  "revised_label_rows": 25
+ },
+ "verigray": {
+  "sentences": 2044,
+  "revised_binary": 58,
+  "revised_false_negative": 34,
+  "category_changed": 98,
+  "revised_label_rows": 88
+ },
+ "farebio": {
+  "sentences": 1458,
+  "revised_binary": 77,
+  "revised_false_negative": 50,
+  "invalid_labels_dropped": 7,
+  "revised_label_rows": 77
+ }
+}

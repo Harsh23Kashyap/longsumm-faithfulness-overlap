@@ -1,0 +1,31 @@
+{
+ "dev_slice": "storysumm",
+ "dev_strata_low_vs_high": {
+  "storysumm": [
+   12,
+   246,
+   9,
+   247
+  ]
+ },
+ "dev_rr": 1.3387533875338755,
+ "dev_lo95": 0.5744651856078783,
+ "dev_hi95": 3.1198768481277446,
+ "eval_events_false_negative": 84,
+ "eval_projected_log_halfwidth": 0.427707064862545,
+ "eval_projected_ci_at_rr1": [
+  0.6520023812341447,
+  1.5337367297756597
+ ],
+ "eval_mde_rr_80pct_power": 1.8422913442306972,
+ "eval_projected_ci_halves_thirds": {
+  "halves": [
+   0.6520023812341447,
+   1.5337367297756597
+  ],
+  "thirds_low_vs_high": [
+   0.5922466844723043,
+   1.6884856027366477
+  ]
+ }
+}

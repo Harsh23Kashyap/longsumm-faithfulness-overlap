@@ -1,0 +1,46 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment (environment/.venv from environment/uv.lock, Python 3.13.14), no new build; PYTHONDONTWRITEBYTECODE=1, python -B, PYTHONNOUSERSITE=1, pytest -p no:cacheprovider; output into the new directory results/rerun/",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 PYTHONPATH=../../toolkit ./environment/.venv/bin/python -B ./scripts/run_primary.py ./results/rerun",
+  "cd ../../toolkit && python3 -m prt heavy -- /usr/bin/env PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1 PYTHONPATH=../../toolkit ./environment/.venv/bin/python -B -m pytest -q -p no:cacheprovider ./tests"
+ ],
+ "methods_rerun": [
+  "primary overlap halves (Mantel-Haenszel RR)",
+  "control: position in summary",
+  "per-dataset RR",
+  "mechanism check (FaRE-Bio Hedging Removal share)",
+  "unit tests tests/test_analysis.py"
+ ],
+ "compared": [
+  ".control_position.hi95",
+  ".control_position.lo95",
+  ".control_position.rr",
+  ".control_position.strata_late_vs_early.farebio",
+  ".control_position.strata_late_vs_early.verigray",
+  ".mechanism_check_farebio.high.categorized",
+  ".mechanism_check_farebio.high.events",
+  ".mechanism_check_farebio.high.reframing_or_hedging",
+  ".mechanism_check_farebio.low.categorized",
+  ".mechanism_check_farebio.low.events",
+  ".mechanism_check_farebio.low.reframing_or_hedging",
+  ".per_dataset_rr.farebio",
+  ".per_dataset_rr.verigray",
+  ".primary.hi95",
+  ".primary.lo95",
+  ".primary.rr",
+  ".primary.strata_low_vs_high.farebio",
+  ".primary.strata_low_vs_high.verigray",
+  ".primary.verdict"
+ ],
+ "excluded_fields": [
+  "progress.jsonl timestamps",
+  "run.log"
+ ],
+ "tolerances": {
+  "counts and verdict": "exact",
+  "ratios and interval bounds": "absolute 1e-9 (PROTOCOL.md, Rerun tolerance)"
+ },
+ "matched": true,
+ "differences": []
+}

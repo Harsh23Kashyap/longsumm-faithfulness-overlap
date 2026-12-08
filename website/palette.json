@@ -1,0 +1,100 @@
+{
+ "pairs": [
+  {
+   "name": "light body text on paper",
+   "fg": "#1c1b17",
+   "bg": "#f7f4ec",
+   "kind": "text"
+  },
+  {
+   "name": "light secondary text on paper",
+   "fg": "#57534a",
+   "bg": "#f7f4ec",
+   "kind": "text"
+  },
+  {
+   "name": "light ink on highlighter",
+   "fg": "#1c1b17",
+   "bg": "#f2e400",
+   "kind": "text"
+  },
+  {
+   "name": "light proof red on paper",
+   "fg": "#a3261b",
+   "bg": "#f7f4ec",
+   "kind": "text"
+  },
+  {
+   "name": "light body text on raised card",
+   "fg": "#1c1b17",
+   "bg": "#fffdf7",
+   "kind": "text"
+  },
+  {
+   "name": "light high-half bar on paper",
+   "fg": "#8a8478",
+   "bg": "#f7f4ec",
+   "kind": "ui"
+  },
+  {
+   "name": "light low-half bar on paper",
+   "fg": "#1c1b17",
+   "bg": "#f7f4ec",
+   "kind": "ui"
+  },
+  {
+   "name": "light control border on paper",
+   "fg": "#6f6a5e",
+   "bg": "#f7f4ec",
+   "kind": "ui"
+  },
+  {
+   "name": "dark body text on ink",
+   "fg": "#ece7da",
+   "bg": "#191814",
+   "kind": "text"
+  },
+  {
+   "name": "dark secondary text on ink",
+   "fg": "#b0a996",
+   "bg": "#191814",
+   "kind": "text"
+  },
+  {
+   "name": "dark ink on highlighter",
+   "fg": "#1c1b17",
+   "bg": "#f2e400",
+   "kind": "text"
+  },
+  {
+   "name": "dark proof red on ink",
+   "fg": "#ff8f7f",
+   "bg": "#191814",
+   "kind": "text"
+  },
+  {
+   "name": "dark body text on raised card",
+   "fg": "#ece7da",
+   "bg": "#24221d",
+   "kind": "text"
+  },
+  {
+   "name": "dark high-half bar on ink",
+   "fg": "#8a8478",
+   "bg": "#191814",
+   "kind": "ui"
+  },
+  {
+   "name": "dark low-half bar on ink",
+   "fg": "#ece7da",
+   "bg": "#191814",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control border on ink",
+   "fg": "#8f887a",
+   "bg": "#191814",
+   "kind": "ui"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+  "paper": {
+    "title": "Revisiting Faithfulness Annotations for Long-form Summaries",
+    "version": "DOI 10.18653/v1/2026.law-main.12",
+    "url": "https://aclanthology.org/2026.law-main.12.pdf",
+    "pdf_sha256": "f1bc2bf05f52aa2f2d5870faa3f714896cda2ca733cf9631e09b05c3351caaee"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Related Work",
+    "3 Datasets (Table 1)",
+    "4 Reassessment Procedure (Figure 2)",
+    "5 Reassessment Outcomes (Table 2)",
+    "6 Error Analysis (Figure 3, Table 3)",
+    "7 Annotation Revisions Enhance System Comparisons (Table 4)",
+    "8 Recommendations",
+    "Limitations",
+    "Ethical Considerations"
+  ],
+  "pages_total": 15,
+  "pages_read": 9,
+  "pages_skimmed": 6,
+  "figures_total": 3,
+  "figures_inspected": [
+    "Figure 1 (text only)",
+    "Figure 2 (text only)",
+    "Figure 3 (page 5 rendered as an image; bars carry no numeric labels)",
+    "Table 1",
+    "Table 2 (page 5 rendered as an image)",
+    "Table 3",
+    "Table 4"
+  ],
+  "code": {
+    "repo": "https://github.com/cs329yangzhong/faithfulEval4LongSumm",
+    "commit": "36514bcaeb11dc71da344c55295bfd441247ff61",
+    "license": "Apache-2.0",
+    "files_read": [
+      {"path": "README.md", "lines": 71},
+      {"path": "LICENSE", "lines": 5},
+      {"path": "datasets/original_annot/storysumm_w_subj.json", "lines": 0},
+      {"path": "datasets/original_annot/verigray.jsonl", "lines": 1},
+      {"path": "revised_label/storysumm_annotated_result.jsonl", "lines": 1}
+    ]
+  },
+  "excluded": [
+    {"path": "DMRST/", "reason": "RST parser with torch pickle data; not on the reproduced path; pickles are never loaded"},
+    {"path": "describe/", "reason": "LLM auditing tool that calls paid APIs; not on the reproduced path"},
+    {"path": "pages 10 to 15", "reason": "references and appendices skimmed; no claim is drawn from them"}
+  ],
+  "open_questions": [
+    "Does the release include StorySumm per-annotator votes? The paper's 151 of 580 vote analysis uses raw files shared by the StorySumm authors. storysumm_w_subj.json shows aggregated errors and a 'subjective' count per sentence.",
+    "Why does revised_label/farebio_annotated_result.jsonl have 2,235 lines when Table 2 reports 78 revised FaRE-Bio sentences out of 1,445?",
+    "revised_label/storysumm_annotated_result.jsonl has 25 lines while Table 2 reports 28 StorySumm revisions; footnote 6 mentions 2 more corrected by the dataset authors.",
+    "FaRE-Bio license on the CSIRO collection page has not been read."
+  ]
+}

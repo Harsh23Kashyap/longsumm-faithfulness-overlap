@@ -1,0 +1,1 @@
+power_check.py first run wrote results/dev/power_check.json; the console tee failed because results/dev did not exist yet. A second invocation was refused by open_new (FileExistsError), so the json is from the first run.

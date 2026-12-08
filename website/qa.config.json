@@ -1,0 +1,68 @@
+{
+ "base": "/",
+ "readySelector": "#app[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "storageKeys": [
+  "longsumm-faithfulness-viewer"
+ ],
+ "steps": [
+  {
+   "name": "choose a high overlap case",
+   "actions": [
+    {
+     "select": [
+      "#case-b",
+      "vg-0-3"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#slot-b",
+      "contradicting"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "open methods",
+   "actions": [
+    {
+     "click": "details summary"
+    }
+   ],
+   "expect": [
+    {
+     "visible": "details p"
+    }
+   ]
+  }
+ ],
+ "export": {
+  "trigger": "#export",
+  "checker": "python3 website/tools/check_export.py {file}"
+ },
+ "minTabStops": 8,
+ "motion": {
+  "reducedExpect": [
+   {
+    "hidden": "#play"
+   }
+  ],
+  "play": "#play",
+  "pausedExpect": [
+   {
+    "text": [
+     "#playstate",
+     "paused"
+    ]
+   }
+  ]
+ },
+ "colorSchemes": [
+  "light",
+  "dark"
+ ]
+}
